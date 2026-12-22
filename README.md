@@ -1,4 +1,4 @@
-Classical Cryptography Using C
+##Classical Cryptography Using C
 
 # About the Project
 A C-based cryptography toolkit implementing encryption and decryption techniques with a focus on understanding the mathematical concepts behind cryptography.
